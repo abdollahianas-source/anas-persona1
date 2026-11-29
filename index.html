@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anas Abdollahi</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080b16;
+    color: white;
+    font-family: Tahoma, sans-serif;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #39e7ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #39e7ff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #39e7ff;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 20px;
+    line-height: 2;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: #39e7ff;
+    color: #080b16;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #39e7ff;
+}
+
+section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+h2 {
+    color: #39e7ff;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #121a2e;
+    padding: 30px;
+    margin: 15px auto;
+    max-width: 600px;
+    border-radius: 15px;
+    border: 1px solid #293750;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #39e7ff;
+}
+
+.card p {
+    color: #bbb;
+    line-height: 2;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    border-top: 1px solid #222;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ANAS.</div>
+
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#about">درباره من</a>
+        <a href="#skills">علاقه‌مندی‌ها</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div>
+        <h1>سلام، من <span>انس عبداللهی</span> هستم</h1>
+
+        <p>
+            ۱۶ سالمه و به دنیای تکنولوژی،
+            برنامه‌نویسی و خلاقیت علاقه دارم.
+            <br>
+            به دنیای شخصی من خوش اومدی!
+        </p>
+
+        <a href="#about" class="btn">بیشتر درباره من</a>
+    </div>
+</div>
+
+<section id="about">
+    <h2>درباره من</h2>
+
+    <div class="card">
+        <p>
+            من انس عبداللهی هستم.
+            عاشق یادگیری تکنولوژی و ساختن
+            ایده‌های جدیدم.
+            هدفم پیشرفت و ساختن آینده‌ای متفاوت است.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>علاقه‌مندی‌های من</h2>
+
+    <div class="card">
+        <h3>💻 برنامه‌نویسی</h3>
+        <p>یادگیری کدنویسی و ساخت سایت</p>
+    </div>
+
+    <div class="card">
+        <h3>🚀 تکنولوژی</h3>
+        <p>دنیای کامپیوتر و فناوری‌های جدید</p>
+    </div>
+
+    <div class="card">
+        <h3>🎨 طراحی</h3>
+        <p>طراحی خلاقانه و ایده‌های خاص</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 | طراحی شده توسط انس عبداللهی
+</footer>
+
+</body>
+</html>
